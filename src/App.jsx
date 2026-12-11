@@ -1,5 +1,4 @@
 import { useState } from "react";
-import "./App.css";
 import PasswordCheckbox from "./components/PasswordCheckbox/PasswordCheckbox";
 import InfoMessage from "./components/InfoMessage/InfoMessage";
 import PasswordDisplay from "./components/PasswordDisplay/PasswordDisplay";
